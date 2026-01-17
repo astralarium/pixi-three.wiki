@@ -1,3 +1,3 @@
 Welcome to the pixi-three wiki!
 
-[Example Animation](https://github.com/user-attachments/assets/b364907a-d6aa-4667-a152-11c5ef7edd25)
+[pixi-three.webm](https://github.com/user-attachments/assets/2c9ba6c1-b0c3-417e-a6ee-cb955f790282)
